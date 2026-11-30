@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arreglos y Matrices/Arreglos y Matrices.iml" filepath="$PROJECT_DIR$/Arreglos y Matrices/Arreglos y Matrices.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ciclos/Ciclos.iml" filepath="$PROJECT_DIR$/Ciclos/Ciclos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Funciones/Funciones.iml" filepath="$PROJECT_DIR$/Funciones/Funciones.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Operadores JAVA/Operadores JAVA.iml" filepath="$PROJECT_DIR$/Operadores JAVA/Operadores JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/udemy-java.iml" filepath="$PROJECT_DIR$/.idea/udemy-java.iml" />
+    </modules>
+  </component>
+</project>
